@@ -1,7 +1,7 @@
 import java.util.*;
 import java.io.File;
 import java.io.IOException;
-// Master Branch
+// Fred Branch
 public class OrganizingAnimals
 	{
 		static Scanner animalList;
